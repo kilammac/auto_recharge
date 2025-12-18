@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_service_description">Service pour automatiser les recharges USSD et lire les réponses</string>
+</resources>
